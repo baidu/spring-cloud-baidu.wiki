@@ -1,8 +1,8 @@
 ## Introdution
-* [Spring Cloud Formula Introduction](https://github.com/baidu/spring-cloud-formula/wiki/Home)
+* [Formula Introduction](https://github.com/baidu/spring-cloud-formula/wiki/Home)
 
 ## Getting Started
-* [Spring Cloud Formula Launcher](https://github.com/baidu/spring-cloud-formula/wiki/Launcher)
+* [Formula Launcher](https://github.com/baidu/spring-cloud-formula/wiki/Launcher)
 
 ## Design Documment
 
