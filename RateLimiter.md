@@ -37,7 +37,7 @@ ratelimiter-spring-boot-starter为服务端限流的SDK，提供单节点维度�
     <version>{version}<version>
 </dependency>
 ```
-版本号请从[maven仓库](http://maven.scm.baidu.com:8081/nexus/index.html#nexus-search)中获取最新版本
+版本号请从maven仓库中获取最新版本
 
 ### 配置限流规则
 在Spring Boot项目的application.properties/application.yml中配置限流规则
@@ -90,7 +90,7 @@ formula:
     <version>{version}<version>
 </dependency>
 ```
-版本号请从[maven仓库](http://maven.scm.baidu.com:8081/nexus/index.html#nexus-search)中获取最新版本。
+版本号请从maven仓库中获取最新版本。
 
 并参考[spring cloud config client文档](https://cloud.spring.io/spring-cloud-config/multi/multi__spring_cloud_config_client.html#config-first-bootstrap)，配置项目
 ### 配置限流规则
